@@ -132,6 +132,6 @@ O perfil `demo` cria, somente em um banco vazio, 36 participantes fictícios, 6 
 
 ## Segurança
 
-- Senhas e chaves nunca são versionadas: a conta principal vem das variáveis `ADMIN_USUARIO` e `ADMIN_SENHA`, e o deploy usa os segredos do repositório no GitHub.
+- Senhas e chaves nunca são versionadas: a conta principal vem das variáveis `ADMIN_USUARIO` e `ADMIN_SENHA`, e o deploy usa os segredos do repositório no GitHub. O arquivo `.env.example` lista as variáveis, sem valores.
 - Todos os dados deste repositório (telas, testes e perfil `demo`) são fictícios. Não versione planilhas, bancos ou documentos com dados reais de participantes.
 - Para relatar uma vulnerabilidade, veja [`SECURITY.md`](SECURITY.md).
